@@ -12,7 +12,7 @@ This repository tracks my progress as I learn FastAPI fundamentals using a modul
 - **Password Hashing:** `bcrypt`
 - **API Testing:** Swagger UI (`/docs`)
 
-## What's Implemented So Far
+## What's Implemented So Far 
 
 - **Modular Project Structure:** Separated routes into `routers/auth.py` and `routers/expenses.py`, connected through `main.py`.
 - **User Authentication:**
