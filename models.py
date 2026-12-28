@@ -1,5 +1,5 @@
 from database import Base
-from sqlalchemy import Column, Integer, String, Boolean, Float, ForeignKey
+from sqlalchemy import Column, Integer, String, Boolean, ForeignKey
 
 
 class Users(Base):
@@ -15,13 +15,12 @@ class Users(Base):
     role = Column(String)
 
 
-class Expenses(Base):
-    __tablename__ = 'expenses'
+class Todos(Base):
+    __tablename__ = 'todos'
 
     id = Column(Integer, primary_key=True, index=True)
     title = Column(String)
     description = Column(String)
-    amount = Column(Float)
-    category = Column(String)
-    is_recurring = Column(Boolean, default=False)
+    priority = Column(Integer)
+    complete = Column(Boolean, default=False)
     owner_id = Column(Integer, ForeignKey("users.id"))
